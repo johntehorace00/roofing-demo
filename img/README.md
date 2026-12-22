@@ -14,3 +14,8 @@ Free to use with no credit needed: pexels.com or unsplash.com. Only use photos w
 | job1.jpg to job6.jpg | "house roof aerial", "metal roof house", "roof shingles closeup" | Recent projects grid |
 
 Until a photo is here, the site shows a shingle-pattern placeholder, so nothing breaks.
+
+## Current photos (free Pexels license, no credit required)
+hero 33404248 · crew 33501308 · replacement 37677394 · repair 37623618 · storm-damage 16796326 · storm 4170448 ·
+job1 19640443 · job2 5264807 · job3 18098285 · job4 10025299 · job5 18098286 · job6 3997060
+(pexels.com/photo/<id>). Swap any for the client's real job photos.
