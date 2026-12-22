@@ -4,4 +4,4 @@ A sample website for a **made-up** roofing company near Pearland, TX. It shows l
 
 Bayou Ridge Roofing, its phone number, reviews and job tiles are fictional. The form sends nothing.
 
-Built by John'te, a local web guy in Pearland.
+Built by John'te, a web designer based in Pearland.
